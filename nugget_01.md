@@ -31,9 +31,9 @@ The AI confidently replies: "Yes, it is perfectly safe to use any standard multi
 
 Which of the following is the most likely reason the AI gave this dangerous advice?
 
-•⁠  ⁠[( )] The AI was trying to trick the apprentice on purpose.
-•⁠  ⁠[(X)] The AI lacks real-world context and can hallucinate unsafe safety rules.
-•⁠  ⁠[( )] The AI is programmed to ignore all safety regulations.
+- [( )] The AI was trying to trick the apprentice on purpose.
+- ⁠[(X)] The AI lacks real-world context and can hallucinate unsafe safety rules.
+- ⁠[( )] The AI is programmed to ignore all safety regulations.
 
 ---
 
