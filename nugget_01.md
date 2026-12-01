@@ -25,9 +25,6 @@ The AI confidently replies: "Yes, it is perfectly safe to use any standard multi
 
 ## Knowledge Check
 
---{{1}}--
-Let's test your understanding. Read the question below and select the correct answer. If you are stuck, use the hint.
-
 [[?]] Hint: Think about what personal protective equipment (PPE) and specialized tools are required for live electrical work.
 
 [[?]] Hint: AI models generate text based on patterns; they do not actually "know" the physical safety risks of your specific workplace.
@@ -38,7 +35,6 @@ Which of the following is the most likely reason the AI gave this dangerous advi
 •⁠  ⁠[(X)] The AI lacks real-world context and can hallucinate unsafe safety rules.
 •⁠  ⁠[( )] The AI is programmed to ignore all safety regulations.
 
-*
+---
 
-<!-- AI Declaration -->
 *AI Declaration:* This mini-nugget was generated with the support of an AI tool based on a specific instructional design prompt. The human author reviewed and corrected the factual accuracy and didactical structure.
